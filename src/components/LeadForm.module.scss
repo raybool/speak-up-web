@@ -1,0 +1,156 @@
+@use '../styles/variables' as *;
+
+.formWrapper {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.label {
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+  color: $color-text-dark;
+}
+
+.required {
+  color: $color-error;
+}
+
+.input,
+.select,
+.textarea {
+  padding: $spacing-md;
+  border: 2px solid $color-border;
+  border-radius: $border-radius-md;
+  font-size: $font-size-base;
+  transition: all $transition-base;
+  background-color: $color-background-white;
+  color: $color-text;
+
+  &:focus {
+    outline: none;
+    border-color: $color-primary;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  &::placeholder {
+    color: $color-text-light;
+  }
+}
+
+.inputError {
+  border-color: $color-error;
+
+  &:focus {
+    border-color: $color-error;
+    box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+  }
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 100px;
+  font-family: inherit;
+}
+
+.select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%232C3E50' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right $spacing-md center;
+  padding-right: $spacing-2xl;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: flex-start;
+  gap: $spacing-sm;
+  cursor: pointer;
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  cursor: pointer;
+  accent-color: $color-primary;
+  flex-shrink: 0;
+}
+
+.checkboxText {
+  font-size: $font-size-sm;
+  color: $color-text;
+  line-height: $line-height-normal;
+}
+
+.error {
+  color: $color-error;
+  font-size: $font-size-sm;
+  margin-top: -$spacing-xs;
+}
+
+.toastSuccess,
+.toastError {
+  padding: $spacing-md;
+  border-radius: $border-radius-md;
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+  animation: slideUp $transition-base;
+}
+
+.toastSuccess {
+  background-color: rgba(39, 174, 96, 0.1);
+  color: $color-success;
+  border: 1px solid rgba(39, 174, 96, 0.3);
+}
+
+.toastError {
+  background-color: rgba(231, 76, 60, 0.1);
+  color: $color-error;
+  border: 1px solid rgba(231, 76, 60, 0.3);
+}
+
+.submitButton {
+  padding: $spacing-md $spacing-xl;
+  background-color: $color-primary;
+  color: white;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  border-radius: $border-radius-md;
+  transition: all $transition-base;
+  margin-top: $spacing-sm;
+
+  &:hover:not(:disabled) {
+    background-color: $color-primary-dark;
+    transform: translateY(-2px);
+    box-shadow: $shadow-lg;
+  }
+
+  &:active:not(:disabled) {
+    transform: translateY(0);
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+  }
+}
+

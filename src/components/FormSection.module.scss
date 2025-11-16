@@ -1,0 +1,40 @@
+@use '../styles/variables' as *;
+
+.section {
+  padding: $spacing-4xl 0;
+  background: linear-gradient(135deg, $color-background-white 0%, $color-background 100%);
+
+  @media (max-width: $breakpoint-md) {
+    padding: $spacing-3xl 0;
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 $spacing-lg;
+
+  @media (max-width: $breakpoint-md) {
+    padding: 0 $spacing-md;
+  }
+}
+
+.title {
+  text-align: center;
+  margin-bottom: $spacing-md;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: $font-size-lg;
+  color: $color-text-light;
+  margin-bottom: $spacing-3xl;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @media (max-width: $breakpoint-sm) {
+    font-size: $font-size-base;
+  }
+}
+

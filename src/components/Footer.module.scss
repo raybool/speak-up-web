@@ -1,0 +1,104 @@
+@use '../styles/variables' as *;
+
+.footer {
+  background-color: $color-text-dark;
+  color: white;
+  padding: $spacing-4xl 0 $spacing-lg;
+
+  @media (max-width: $breakpoint-md) {
+    padding: $spacing-3xl 0 $spacing-md;
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 $spacing-lg;
+
+  @media (max-width: $breakpoint-md) {
+    padding: 0 $spacing-md;
+  }
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: $spacing-3xl;
+  margin-bottom: $spacing-3xl;
+
+  @media (max-width: $breakpoint-md) {
+    grid-template-columns: 1fr;
+    gap: $spacing-2xl;
+  }
+}
+
+.brand {
+  max-width: 400px;
+}
+
+.logo {
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-bold;
+  color: $color-primary-light;
+  margin-bottom: $spacing-md;
+}
+
+.tagline {
+  font-size: $font-size-base;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: $line-height-relaxed;
+  margin: 0;
+}
+
+.linksTitle,
+.contactsTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  margin-bottom: $spacing-md;
+  color: white;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.link {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: $font-size-base;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $color-primary-light;
+  }
+}
+
+.contacts {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.contact {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: $font-size-base;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $color-primary-light;
+  }
+}
+
+.copyright {
+  padding-top: $spacing-xl;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+
+  p {
+    font-size: $font-size-sm;
+    color: rgba(255, 255, 255, 0.6);
+    margin: 0;
+  }
+}
+
